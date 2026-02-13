@@ -1,0 +1,27 @@
+{
+  "name": "example-svelte-vite",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@stateloom/core": "workspace:^",
+    "@stateloom/store": "workspace:^",
+    "@stateloom/atom": "workspace:^",
+    "@stateloom/proxy": "workspace:^",
+    "@stateloom/svelte": "workspace:^",
+    "@stateloom/devtools": "workspace:^",
+    "@stateloom/persist": "workspace:^"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "svelte": "^5.0.0",
+    "svelte-check": "^4.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.0"
+  }
+}

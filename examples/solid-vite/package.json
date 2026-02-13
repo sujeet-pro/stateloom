@@ -1,0 +1,26 @@
+{
+  "name": "example-solid-vite",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@stateloom/core": "workspace:^",
+    "@stateloom/store": "workspace:^",
+    "@stateloom/atom": "workspace:^",
+    "@stateloom/proxy": "workspace:^",
+    "@stateloom/solid": "workspace:^",
+    "@stateloom/devtools": "workspace:^",
+    "@stateloom/persist": "workspace:^",
+    "solid-js": "^1.9.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}

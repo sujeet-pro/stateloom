@@ -1,0 +1,29 @@
+{
+  "name": "@stateloom/example-react-vite",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@stateloom/core": "workspace:^",
+    "@stateloom/store": "workspace:^",
+    "@stateloom/atom": "workspace:^",
+    "@stateloom/proxy": "workspace:^",
+    "@stateloom/react": "workspace:^",
+    "@stateloom/devtools": "workspace:^",
+    "@stateloom/persist": "workspace:^",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.0"
+  }
+}

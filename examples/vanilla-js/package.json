@@ -1,0 +1,23 @@
+{
+  "name": "@stateloom/example-vanilla-js",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@stateloom/core": "workspace:^",
+    "@stateloom/store": "workspace:^",
+    "@stateloom/atom": "workspace:^",
+    "@stateloom/proxy": "workspace:^",
+    "@stateloom/devtools": "workspace:^",
+    "@stateloom/persist": "workspace:^"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.0.0"
+  }
+}

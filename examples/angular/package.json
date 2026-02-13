@@ -1,0 +1,36 @@
+{
+  "name": "@stateloom/example-angular",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "ng serve",
+    "build": "ng build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@angular/common": "^19.0.0",
+    "@angular/compiler": "^19.0.0",
+    "@angular/core": "^19.0.0",
+    "@angular/platform-browser": "^19.0.0",
+    "@angular/platform-browser-dynamic": "^19.0.0",
+    "@angular/router": "^19.0.0",
+    "@stateloom/angular": "workspace:^",
+    "@stateloom/atom": "workspace:^",
+    "@stateloom/core": "workspace:^",
+    "@stateloom/devtools": "workspace:^",
+    "@stateloom/persist": "workspace:^",
+    "@stateloom/proxy": "workspace:^",
+    "@stateloom/store": "workspace:^",
+    "@stateloom/tab-sync": "workspace:^",
+    "rxjs": "^7.8.0",
+    "tslib": "^2.6.0",
+    "zone.js": "^0.15.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^19.0.0",
+    "@angular/cli": "^19.0.0",
+    "@angular/compiler-cli": "^19.0.0",
+    "typescript": "~5.7.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false
+  },
+  "include": ["eslint.config.ts", "vitest.workspace.ts", "env.d.ts"],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/store" },
+    { "path": "packages/atom" },
+    { "path": "packages/proxy" },
+    { "path": "packages/react" },
+    { "path": "packages/vue" },
+    { "path": "packages/solid" },
+    { "path": "packages/svelte" },
+    { "path": "packages/angular" },
+    { "path": "packages/devtools" },
+    { "path": "packages/persist" },
+    { "path": "packages/tab-sync" },
+    { "path": "packages/history" },
+    { "path": "packages/immer" },
+    { "path": "packages/telemetry" },
+    { "path": "packages/server" },
+    { "path": "packages/testing" },
+    { "path": "packages/persist-redis" }
+  ]
+}
