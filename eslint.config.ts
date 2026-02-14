@@ -58,6 +58,7 @@ export default [
       '**/coverage/**',
       '**/out-tsc/**',
       'docs/**',
+      'scripts/**',
       'temp/**',
       '**/next-env.d.ts',
       '**/svelte.config.js',

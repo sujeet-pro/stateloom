@@ -7,6 +7,8 @@ import {
 } from '@angular/core';
 import { subscribe } from '@stateloom/proxy';
 import { settings, getSettingsSnapshot } from '../../state/settings.js';
+import { CodeBlockComponent } from '../code-block/code-block.component';
+import { CODE_SNIPPETS } from '../../code-snippets';
 
 /**
  * Settings component demonstrating the proxy paradigm:
@@ -18,9 +20,19 @@ import { settings, getSettingsSnapshot } from '../../state/settings.js';
 @Component({
   selector: 'app-proxy-settings',
   standalone: true,
+  imports: [CodeBlockComponent],
   template: `
-    <section>
-      <h2>Settings (Proxy Paradigm)</h2>
+    <div class="sl-page-header">
+      <h1>Proxy</h1>
+      <p>Valtio-like mutable proxy with automatic tracking and snapshots.</p>
+      <div class="sl-badges">
+        <span class="sl-badge">&#64;stateloom/proxy</span>
+        <span class="sl-badge">&#64;stateloom/angular</span>
+      </div>
+    </div>
+
+    <div class="sl-demo-card">
+      <h2>Live Demo</h2>
       <p><em>Direct mutation via proxy — no .set() calls needed.</em></p>
 
       <div>
@@ -72,10 +84,37 @@ import { settings, getSettingsSnapshot } from '../../state/settings.js';
 
       <p><strong>Current snapshot:</strong></p>
       <pre>{{ snapshotJson() }}</pre>
-    </section>
+    </div>
+
+    <app-code-block title="State — state/settings.ts" [code]="snippets.settingsState" />
+    <app-code-block
+      title="Component — proxy-settings.component.ts"
+      [code]="snippets.settingsComponent"
+    />
+
+    <div class="sl-info-box">
+      <h3>How it works</h3>
+      <ul>
+        <li>
+          <code>observable()</code> wraps a plain object in a deeply-proxied reactive wrapper.
+        </li>
+        <li>
+          Mutate properties directly — <code>settings.theme = 'dark'</code> — no action creators
+          needed.
+        </li>
+        <li>
+          <code>snapshot()</code> returns an immutable, structurally-shared copy for safe reads.
+        </li>
+        <li>
+          <code>subscribe()</code> fires a callback on every mutation, used here to sync Angular
+          signals.
+        </li>
+      </ul>
+    </div>
   `,
 })
 export class ProxySettingsComponent {
+  readonly snippets = CODE_SNIPPETS;
   private readonly destroyRef = inject(DestroyRef);
 
   /** Angular signal holding the current snapshot. */

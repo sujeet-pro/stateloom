@@ -1,6 +1,6 @@
 import { createStore } from '@stateloom/store';
 import { logger } from '@stateloom/devtools';
-import { persist, memoryStorage } from '@stateloom/persist';
+import { persist, localStorageBackend } from '@stateloom/persist';
 
 type Todo = {
   readonly id: number;
@@ -19,7 +19,7 @@ type TodoState = {
 /** Only persist the data fields, not actions. */
 const persistMw = persist<TodoState>({
   key: 'stateloom-todos',
-  storage: memoryStorage(),
+  storage: localStorageBackend(),
   partialize: (s) => ({ items: s.items, nextId: s.nextId }),
 });
 

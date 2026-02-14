@@ -420,3 +420,11 @@ See the complete [Vue + Vite example](https://github.com/stateloom/stateloom/tre
 - [Vue API Reference](/api/vue/) -- Full composables documentation
 - [Store API Reference](/api/store/) -- Store patterns and middleware
 - [Getting Started](/guide/getting-started) -- Core concepts and paradigm comparison
+
+## Live Demo
+
+Try the Vue example directly in your browser:
+
+<iframe src="https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/vue-vite?embed=1&file=src/main.ts&theme=dark" style="width:100%;height:500px;border:0;border-radius:4px;overflow:hidden;" allow="accelerometer; ambient-light-sensor; camera; encrypted-media; geolocation; gyroscope; hid; microphone; midi; payment; usb; vr; xr-spatial-tracking" sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts"></iframe>
+
+[Open in StackBlitz](https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/vue-vite?file=src/main.ts&theme=dark) | <a href="/stateloom/demos/vue-vite/" target="_blank">Open Static Demo</a>

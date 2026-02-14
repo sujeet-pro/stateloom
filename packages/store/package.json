@@ -1,6 +1,6 @@
 {
   "name": "@stateloom/store",
-  "version": "0.0.0",
+  "version": "1.0.0-alpha.0",
   "description": "Store-based state management for StateLoom",
   "type": "module",
   "sideEffects": false,
@@ -43,5 +43,14 @@
   "license": "MIT",
   "publishConfig": {
     "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sujeet-pro/stateloom.git",
+    "directory": "packages/store"
+  },
+  "homepage": "https://projects.sujeet.pro/stateloom/api/store/",
+  "bugs": {
+    "url": "https://github.com/sujeet-pro/stateloom/issues"
   }
 }

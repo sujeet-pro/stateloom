@@ -217,7 +217,7 @@ Unlike React, Solid has true fine-grained reactivity — individual DOM nodes su
 
 StateLoom's signals and stores handle equality semantics internally. A StateLoom signal with `Object.is` equality won't fire subscribers for equal values. By disabling Solid's equality check (`equals: false`), the adapter avoids double-checking and ensures that every StateLoom notification is faithfully forwarded to Solid's reactivity system. This is safe because StateLoom guarantees meaningful change semantics upstream.
 
-### Why Accessor<T> Return Type
+### Why `Accessor<T>` Return Type
 
 Returning `Accessor<T>` (Solid's read-only signal type) matches Solid's ergonomic convention. Components access the value by calling the accessor: `value()`. This integrates naturally with Solid's JSX — `<div>{value()}</div>` — and participates in Solid's fine-grained tracking.
 

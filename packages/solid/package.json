@@ -1,6 +1,6 @@
 {
   "name": "@stateloom/solid",
-  "version": "0.0.0",
+  "version": "1.0.0-alpha.0",
   "type": "module",
   "sideEffects": false,
   "exports": {
@@ -48,5 +48,18 @@
     "tsup": "^8.4.0",
     "typescript": "^5.7.3",
     "vitest": "^3.0.5"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sujeet-pro/stateloom.git",
+    "directory": "packages/solid"
+  },
+  "homepage": "https://projects.sujeet.pro/stateloom/api/solid/",
+  "bugs": {
+    "url": "https://github.com/sujeet-pro/stateloom/issues"
   }
 }

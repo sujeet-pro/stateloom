@@ -358,3 +358,11 @@ See the complete [Vanilla JS example](https://github.com/stateloom/stateloom/tre
 - [Store API Reference](/api/store/) -- Store patterns and middleware
 - [React + Vite Guide](/guide/react-vite) -- Add React integration
 - [Next.js Guide](/guide/nextjs) -- Server-side rendering
+
+## Live Demo
+
+Try the Vanilla JS example directly in your browser:
+
+<iframe src="https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/vanilla-js?embed=1&file=src/main.ts&theme=dark" style="width:100%;height:500px;border:0;border-radius:4px;overflow:hidden;" allow="accelerometer; ambient-light-sensor; camera; encrypted-media; geolocation; gyroscope; hid; microphone; midi; payment; usb; vr; xr-spatial-tracking" sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts"></iframe>
+
+[Open in StackBlitz](https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/vanilla-js?file=src/main.ts&theme=dark) | <a href="/stateloom/demos/vanilla-js/" target="_blank">Open Static Demo</a>

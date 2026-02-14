@@ -5,6 +5,7 @@ export default withMermaid(
   defineConfig({
     title: 'StateLoom',
     description: 'Universal State Management SDK',
+    base: '/stateloom/',
 
     // Map README.md → index routes so GitHub renders them natively
     // while VitePress serves them as directory index pages
@@ -12,6 +13,9 @@ export default withMermaid(
       'README.md': 'index.md',
       ':path(.*)/README.md': ':path/index.md',
     },
+
+    // Ignore links to demo apps (built after VitePress) and example source dirs
+    ignoreDeadLinks: [/\/demos\//, /\/examples\//],
 
     // Mermaid: browser-side rendering, zero SSR overhead
     mermaid: {
@@ -38,6 +42,7 @@ export default withMermaid(
     themeConfig: {
       nav: [
         { text: 'Guide', link: '/guide/getting-started' },
+        { text: 'Demos', link: '/guide/demos' },
         { text: 'API', link: '/api/core/' },
         { text: 'Architecture', link: '/architecture/design-philosophy' },
         { text: 'Contributing', link: '/contributing/' },
@@ -46,7 +51,10 @@ export default withMermaid(
         '/guide/': [
           {
             text: 'Introduction',
-            items: [{ text: 'Getting Started', link: '/guide/getting-started' }],
+            items: [
+              { text: 'Getting Started', link: '/guide/getting-started' },
+              { text: 'Live Demos', link: '/guide/demos' },
+            ],
           },
           {
             text: 'Framework Guides',

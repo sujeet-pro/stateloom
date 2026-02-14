@@ -1,20 +1,19 @@
-import { Counter } from './components/Counter';
-import { TodoList } from './components/TodoList';
-import { UserProfile } from './components/UserProfile';
-import { ProxyState } from './components/ProxyState';
+import { HashRouter, Route } from '@solidjs/router';
+import { Layout } from './Layout';
+import { HomePage } from './pages/HomePage';
+import { CounterPage } from './pages/CounterPage';
+import { TodoPage } from './pages/TodoPage';
+import { ProfilePage } from './pages/ProfilePage';
+import { SettingsPage } from './pages/SettingsPage';
 
 export function App() {
   return (
-    <div class="app">
-      <h1>StateLoom + Solid</h1>
-      <p class="subtitle">
-        Demonstrating signal, computed, store, atom, and proxy paradigms with fine-grained
-        reactivity.
-      </p>
-      <Counter />
-      <TodoList />
-      <UserProfile />
-      <ProxyState />
-    </div>
+    <HashRouter root={Layout}>
+      <Route path="/" component={HomePage} />
+      <Route path="/counter" component={CounterPage} />
+      <Route path="/todos" component={TodoPage} />
+      <Route path="/profile" component={ProfilePage} />
+      <Route path="/settings" component={SettingsPage} />
+    </HashRouter>
   );
 }

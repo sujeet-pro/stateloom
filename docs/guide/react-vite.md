@@ -428,3 +428,11 @@ See the complete [React + Vite example](https://github.com/stateloom/stateloom/t
 - [React API Reference](/api/react/) -- Full hooks documentation
 - [Store API Reference](/api/store/) -- Middleware and patterns
 - [DevTools API Reference](/api/devtools/) -- Debugging tools
+
+## Live Demo
+
+Try the React + Vite example directly in your browser:
+
+<iframe src="https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/react-vite?embed=1&file=src/main.tsx&theme=dark" style="width:100%;height:500px;border:0;border-radius:4px;overflow:hidden;" allow="accelerometer; ambient-light-sensor; camera; encrypted-media; geolocation; gyroscope; hid; microphone; midi; payment; usb; vr; xr-spatial-tracking" sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts"></iframe>
+
+[Open in StackBlitz](https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/react-vite?file=src/main.tsx&theme=dark) | <a href="/stateloom/demos/react-vite/" target="_blank">Open Static Demo</a>

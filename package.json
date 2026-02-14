@@ -21,7 +21,9 @@
     "release": "turbo run build && changeset publish",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:preview": "vitepress preview docs",
+    "build:site": "bash scripts/build-site.sh",
+    "sync-example-versions": "tsx scripts/sync-example-versions.ts"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm lint-staged"

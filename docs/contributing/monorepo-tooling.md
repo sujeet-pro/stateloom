@@ -303,9 +303,23 @@ Each package extends this:
 ```bash
 pnpm changeset                 # describe changes
 pnpm changeset version         # bump versions + update CHANGELOGs
+pnpm sync-example-versions     # sync example deps to new version
 git add . && git commit -m "version packages"
 git push                       # CI runs release workflow
 ```
+
+### Syncing Example Versions
+
+Examples use real npm version ranges (e.g., `^1.0.0-alpha.0`) instead of `workspace:^` so that StackBlitz can install packages from the npm registry when loading examples directly from the GitHub repo. pnpm still resolves these to local workspace packages during development because the version range matches.
+
+After any version bump, run:
+
+```bash
+pnpm sync-example-versions              # reads version from packages/core
+pnpm sync-example-versions 1.2.0-beta.0 # explicit version override
+```
+
+The script updates all `@stateloom/*` dependencies in `examples/*/package.json` to `^<version>`.
 
 ## Git Hooks: simple-git-hooks + lint-staged
 
@@ -416,6 +430,7 @@ Before each publish, these tools validate package correctness:
     "version-packages": "changeset version",
     "release": "turbo run build && changeset publish",
     "new-package": "tsx scripts/new-package.ts",
+    "sync-example-versions": "tsx scripts/sync-example-versions.ts",
     "size": "tsx scripts/check-bundle-size.ts",
   },
 }

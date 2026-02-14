@@ -159,6 +159,17 @@ Releases are automated via GitHub Actions:
 2. The Changesets GitHub Action opens a "Version Packages" PR
 3. Merging that PR triggers `pnpm changeset publish` → npm publish
 
+### Syncing Example Versions
+
+Examples use real npm version ranges (not `workspace:^`) so that StackBlitz can load them directly from the repo. After bumping package versions, sync the examples:
+
+```bash
+pnpm sync-example-versions              # reads version from packages/core
+pnpm sync-example-versions 1.2.0-beta.0 # explicit version override
+```
+
+This must be run after every version bump. Forgetting this step will break StackBlitz demos.
+
 ## Adding a New Package
 
 ```bash

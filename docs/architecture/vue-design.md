@@ -248,7 +248,7 @@ Different SSR scenarios call for different approaches:
 
 All three are thin wrappers over the same `provide(SCOPE_KEY, scope)` call, so they are interchangeable and composable.
 
-### Why Readonly<Ref<T>> Return Type
+### Why `Readonly<Ref<T>>` Return Type
 
 Returning `Readonly<Ref<T>>` instead of `Ref<T>` prevents accidental direct mutation of the ref in templates or composables. State changes should flow through the StateLoom source (signal, store, atom) to ensure middleware, devtools, and other subscribers see the change. The read-only type makes this a compile-time constraint.
 

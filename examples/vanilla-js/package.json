@@ -9,12 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@stateloom/core": "workspace:^",
-    "@stateloom/store": "workspace:^",
-    "@stateloom/atom": "workspace:^",
-    "@stateloom/proxy": "workspace:^",
-    "@stateloom/devtools": "workspace:^",
-    "@stateloom/persist": "workspace:^"
+    "@stateloom/core": "^1.0.0-alpha.0",
+    "@stateloom/store": "^1.0.0-alpha.0",
+    "@stateloom/atom": "^1.0.0-alpha.0",
+    "@stateloom/proxy": "^1.0.0-alpha.0",
+    "@stateloom/devtools": "^1.0.0-alpha.0",
+    "highlight.js": "^11.11.0",
+    "@stateloom/persist": "^1.0.0-alpha.0"
   },
   "devDependencies": {
     "typescript": "^5.7.3",

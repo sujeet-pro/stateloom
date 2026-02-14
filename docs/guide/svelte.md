@@ -359,3 +359,11 @@ See the complete [Svelte + Vite example](https://github.com/stateloom/stateloom/
 - [Svelte API Reference](/api/svelte/) -- Full adapter documentation
 - [Store API Reference](/api/store/) -- Store patterns and middleware
 - [Getting Started](/guide/getting-started) -- Core concepts and paradigm comparison
+
+## Live Demo
+
+Try the Svelte example directly in your browser:
+
+<iframe src="https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/svelte-vite?embed=1&file=src/main.ts&theme=dark" style="width:100%;height:500px;border:0;border-radius:4px;overflow:hidden;" allow="accelerometer; ambient-light-sensor; camera; encrypted-media; geolocation; gyroscope; hid; microphone; midi; payment; usb; vr; xr-spatial-tracking" sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts"></iframe>
+
+[Open in StackBlitz](https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/svelte-vite?file=src/main.ts&theme=dark) | <a href="/stateloom/demos/svelte-vite/" target="_blank">Open Static Demo</a>

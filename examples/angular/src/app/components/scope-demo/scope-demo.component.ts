@@ -1,6 +1,8 @@
 import { Component, type WritableSignal, signal as angularSignal } from '@angular/core';
 import { createScope, signal, serializeScope } from '@stateloom/core';
 import { injectScope } from '@stateloom/angular';
+import { CodeBlockComponent } from '../code-block/code-block.component';
+import { CODE_SNIPPETS } from '../../code-snippets';
 
 /** Shared global signal for demonstrating scope isolation. */
 const sharedCount = signal(0);
@@ -15,9 +17,19 @@ const sharedCount = signal(0);
 @Component({
   selector: 'app-scope-demo',
   standalone: true,
+  imports: [CodeBlockComponent],
   template: `
-    <section>
-      <h2>Scope Isolation Demo</h2>
+    <div class="sl-page-header">
+      <h1>Scope</h1>
+      <p>Per-request state isolation for SSR with createScope and fork.</p>
+      <div class="sl-badges">
+        <span class="sl-badge">&#64;stateloom/core</span>
+        <span class="sl-badge">&#64;stateloom/angular</span>
+      </div>
+    </div>
+
+    <div class="sl-demo-card">
+      <h2>Live Demo</h2>
       <p><em>Scopes prevent state leakage between concurrent SSR requests.</em></p>
 
       <div>
@@ -53,10 +65,35 @@ const sharedCount = signal(0);
         <strong>Note:</strong> Incrementing Scope A or B does not affect the global signal, and vice
         versa. Scope B inherits from A but can diverge.
       </p>
-    </section>
+    </div>
+
+    <app-code-block title="Component — scope-demo.component.ts" [code]="snippets.scopeComponent" />
+
+    <div class="sl-info-box">
+      <h3>How it works</h3>
+      <ul>
+        <li>
+          <code>createScope()</code> creates an isolated state container — reads and writes are
+          scoped.
+        </li>
+        <li>
+          <code>scope.fork()</code> creates a child scope that inherits values but can diverge
+          independently.
+        </li>
+        <li>
+          <code>serializeScope()</code> snapshots all scoped overrides for SSR hydration transfer.
+        </li>
+        <li>
+          <code>provideStateloomScope()</code> integrates scopes with Angular's DI for per-request
+          isolation.
+        </li>
+      </ul>
+    </div>
   `,
 })
 export class ScopeDemoComponent {
+  readonly snippets = CODE_SNIPPETS;
+
   /** The injected scope from provideStateloomScope in app.config.ts. */
   private readonly injectedScope = injectScope();
 

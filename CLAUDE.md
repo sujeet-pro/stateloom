@@ -139,6 +139,7 @@ When executing a skill, read the skill file first, then follow its Required Read
 ### Cascading Updates
 
 - **When changing code in any package, identify all dependent packages and examples that may need updates.** Check and fix tests, docs, and examples for any package that imports from the changed package.
+- **After any version bump, run `pnpm sync-example-versions`** to update `@stateloom/*` dependency versions in example projects. Examples use real npm version ranges (not `workspace:^`) so StackBlitz demos work.
 
 ### Documentation
 
@@ -166,6 +167,10 @@ pnpm typecheck                                     # typecheck all
 
 # Format
 pnpm format                                        # format all files
+
+# Version Sync
+pnpm sync-example-versions                        # sync example deps after version bump
+pnpm sync-example-versions 1.2.0-beta.0          # explicit version override
 ```
 
 ## Project Structure
