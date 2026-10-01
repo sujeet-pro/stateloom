@@ -70,10 +70,10 @@ docs/
 | [Layer Scoping](./architecture/layer-scoping.md)                       | What each layer owns and its boundaries     |
 | [Coding Guidelines](./contributing/coding-guidelines.md)               | TypeScript standards, patterns, code review |
 | [Testing Guidelines](./contributing/testing-guidelines.md)             | Coverage targets, test patterns, debugging  |
-| [Documentation Guidelines](./contributing/documentation-guidelines.md) | Writing style, VitePress, Mermaid           |
+| [Documentation Guidelines](./contributing/documentation-guidelines.md) | Writing style, Pagesmith, Diagramkit        |
 | [Monorepo Tooling](./contributing/monorepo-tooling.md)                 | Build tools, CI/CD, dev environment         |
 | [Contributing](./contributing/)                                        | Setup, workflow, PR process                 |
 
-## For AI Agents
+## For Junie
 
-Claude and other AI agents should read the `CLAUDE.md` file at the repo root for skill definitions and required reading based on task type.
+Junie should read the repository guidance and the relevant skill under `.junie/skills/` before changing content or build configuration.

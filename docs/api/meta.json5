@@ -1,0 +1,32 @@
+{
+  displayName: "API Reference",
+  description: "Reference documentation for the StateLoom packages.",
+  orderBy: "manual",
+  series: [
+    {
+      slug: "core",
+      displayName: "Core",
+      articles: ["core"],
+    },
+    {
+      slug: "paradigms",
+      displayName: "Paradigms",
+      articles: ["store", "atom", "proxy"],
+    },
+    {
+      slug: "adapters",
+      displayName: "Framework Adapters",
+      articles: ["adapters", "react", "vue", "solid", "svelte", "angular"],
+    },
+    {
+      slug: "middleware",
+      displayName: "Middleware",
+      articles: ["middleware-ecosystem", "devtools", "persist", "persist-redis", "history", "immer", "telemetry", "tab-sync"],
+    },
+    {
+      slug: "platform",
+      displayName: "Platform",
+      articles: ["server", "testing"],
+    },
+  ],
+}

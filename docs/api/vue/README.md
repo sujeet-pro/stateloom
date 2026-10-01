@@ -660,4 +660,4 @@ const countRef = useSignal(count); // [!code ++]
 | App-level SSR scope                   | `stateloomPlugin` with `scope` option |
 | Component-level scope                 | `provideScope()` or `ScopeProvider`   |
 
-See the full [Vue + Vite example app](../../../examples/vue-vite/) for a complete working application.
+See the full [Vue + Vite example app](/demos/vue-vite/) for a complete working application.

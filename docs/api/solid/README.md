@@ -633,4 +633,4 @@ function Counter() {
 
 Solid's fine-grained reactivity aligns naturally with StateLoom's signal system. The adapter is minimal (~0.2 KB) because both systems share the same reactive paradigm. For React, Vue, Svelte, or Angular projects, use the corresponding adapter instead.
 
-See the full [Solid + Vite example app](../../../examples/solid-vite/) for a complete working application.
+See the full [Solid + Vite example app](/demos/solid-vite/) for a complete working application.

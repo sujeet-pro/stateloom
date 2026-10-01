@@ -843,4 +843,4 @@ Key differences:
 | Mutable proxy state                | `useSnapshot(proxy)`                  |
 | SSR scope isolation                | `ScopeProvider` + `useScopeContext()` |
 
-See the full [React + Vite example app](../../../examples/react-vite/) and [Next.js SSR example](../../../examples/nextjs-ssr/) for complete working applications.
+See the full [React + Vite example app](/demos/react-vite/) and [Next.js SSR example](https://github.com/sujeet-pro/stateloom/tree/main/examples/nextjs-ssr) for complete working applications.

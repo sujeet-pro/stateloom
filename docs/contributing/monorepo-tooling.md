@@ -4,21 +4,21 @@ This document defines the complete tooling stack for the StateLoom monorepo. Eve
 
 ## Tool Stack Summary
 
-| Concern            | Tool                                 | Why                                               |
-| ------------------ | ------------------------------------ | ------------------------------------------------- |
-| Package manager    | **pnpm**                             | Strict isolation, `workspace:^` protocol, fastest |
-| Build orchestrator | **Turborepo**                        | Minimal config, task caching, zero opinions       |
-| Library bundler    | **tsup**                             | esbuild-powered, ESM+CJS+dts in one config        |
-| App bundler        | **Vite**                             | Native framework plugins, fast HMR                |
-| Test runner        | **Vitest**                           | Vite-native, workspace-aware, Jest-compatible API |
-| Linter             | **ESLint v9** (flat config)          | Single root config, typescript-eslint, extensible |
-| Formatter          | **Prettier**                         | Universal standard, no config debates             |
-| TypeScript         | **Strict mode** + project references | Maximum type safety                               |
-| Versioning         | **Changesets**                       | Coordinated multi-package releases                |
-| Git hooks          | **simple-git-hooks** + lint-staged   | Lightweight, no Husky overhead                    |
-| Docs site          | **VitePress** + Mermaid + Shiki      | Markdown-first, fast, batteries-included          |
-| CI                 | **GitHub Actions**                   | Lint, typecheck, build, test, size check          |
-| Node version       | **20 LTS**                           | Stable, corepack support                          |
+| Concern            | Tool                                   | Why                                               |
+| ------------------ | -------------------------------------- | ------------------------------------------------- |
+| Package manager    | **pnpm**                               | Strict isolation, `workspace:^` protocol, fastest |
+| Build orchestrator | **Turborepo**                          | Minimal config, task caching, zero opinions       |
+| Library bundler    | **tsup**                               | esbuild-powered, ESM+CJS+dts in one config        |
+| App bundler        | **Vite**                               | Native framework plugins, fast HMR                |
+| Test runner        | **Vitest**                             | Vite-native, workspace-aware, Jest-compatible API |
+| Linter             | **ESLint v9** (flat config)            | Single root config, typescript-eslint, extensible |
+| Formatter          | **Prettier**                           | Universal standard, no config debates             |
+| TypeScript         | **Strict mode** + project references   | Maximum type safety                               |
+| Versioning         | **Changesets**                         | Coordinated multi-package releases                |
+| Git hooks          | **simple-git-hooks** + lint-staged     | Lightweight, no Husky overhead                    |
+| Docs site          | **Pagesmith docs preset** + Diagramkit | Markdown-first, static-first, batteries-included  |
+| CI                 | **GitHub Actions**                     | Lint, typecheck, build, test, size check          |
+| Node version       | **24 LTS**                             | Shared Pagesmith/Diagramkit runtime contract      |
 
 ## Package Manager: pnpm
 
@@ -436,6 +436,6 @@ Before each publish, these tools validate package correctness:
 }
 ```
 
-## Documentation Site: VitePress
+## Documentation Site: Pagesmith
 
-The docs site uses VitePress with `vitepress-plugin-mermaid` for browser-side diagram rendering and Shiki (built-in) for syntax highlighting. See [Documentation Guidelines](./documentation-guidelines.md) for details.
+The docs site uses the Pagesmith docs preset for static rendering, Pagefind search, SEO, and GitHub Pages output. Diagramkit renders themed SVG assets before the preset build, and Shiki handles code highlighting. See [Documentation Guidelines](./documentation-guidelines.md) for details.

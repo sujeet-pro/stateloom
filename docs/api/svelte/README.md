@@ -522,4 +522,4 @@ Svelte 5's `$state` rune and StateLoom signals serve different scope. Use runes 
 
 This is the thinnest adapter (~0.1 KB) because StateLoom's `Subscribable` is structurally close to Svelte's store contract. The only gap is the immediate invocation on subscribe, which the bridge handles. For React, Solid, Vue, or Angular projects, use the corresponding adapter instead.
 
-See the full [Svelte + Vite example app](../../../examples/svelte-vite/) for a complete working application.
+See the full [Svelte + Vite example app](/demos/svelte-vite/) for a complete working application.

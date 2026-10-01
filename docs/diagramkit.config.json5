@@ -1,0 +1,12 @@
+{
+  outputDir: ".diagramkit",
+  manifestFile: "manifest.json",
+  useManifest: true,
+  sameFolder: true,
+  defaultFormats: ["svg"],
+  defaultTheme: "both",
+  outputPrefix: "",
+  outputSuffix: "",
+  inputDirs: ["docs"],
+  optimize: { svg: true },
+}

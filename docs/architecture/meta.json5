@@ -1,0 +1,6 @@
+{
+  displayName: "Architecture",
+  description: "Design notes and implementation details for StateLoom.",
+  orderBy: "manual",
+  items: ["design-philosophy", "architecture-overview", "layer-scoping", "core-design", "store-design", "atom-design", "proxy-design", "adapters-overview", "react-design", "vue-design", "solid-design", "svelte-design", "angular-design", "middleware-overview", "devtools-design", "persist-design", "history-design", "immer-design", "telemetry-design", "tab-sync-design", "server-design", "persist-redis-design", "testing-design"],
+}

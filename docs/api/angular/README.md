@@ -754,4 +754,4 @@ export class CounterComponent {
 
 Angular requires more ceremony than other frameworks due to its dependency injection system. This adapter embraces Angular idioms: `inject()`, `DestroyRef`, `InjectionToken`, and `EnvironmentProviders`. For React, Vue, Solid, or Svelte, use the corresponding adapter.
 
-See the full [Angular example app](../../../examples/angular/) for a complete working application.
+See the full [Angular example app](/demos/angular/) for a complete working application.

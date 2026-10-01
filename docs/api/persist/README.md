@@ -708,7 +708,7 @@ const storage = indexedDBStorage({
 - Large capacity — suitable for complex or large state objects
 - Auto-creates the object store on `upgradeneeded`
 
-**See also:** [`IndexedDBStorageOptions`](#indexedbstorageoptions), [`StorageAdapter`](#storageadapter)
+**See also:** [`IndexedDBStorageOptions`](#indexeddbstorageoptions), [`StorageAdapter`](#storageadapter)
 
 ---
 

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "react-vite",
+    "projectDir": "examples/react-vite",
+    "buildCommand": ["pnpm", "build"],
+    "outputDir": "dist",
+    "route": "/demos/react-vite",
+    "language": "tsx",
+    "package": "@stateloom/react",
+    "playground": {
+      "provider": "stackblitz",
+      "url": "https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/react-vite?file=src/main.tsx&theme=dark",
+      "embed": false
+    }
+  },
+  {
+    "id": "vue-vite",
+    "projectDir": "examples/vue-vite",
+    "buildCommand": ["pnpm", "build"],
+    "outputDir": "dist",
+    "route": "/demos/vue-vite",
+    "language": "ts",
+    "package": "@stateloom/vue",
+    "playground": {
+      "provider": "stackblitz",
+      "url": "https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/vue-vite?file=src/main.ts&theme=dark",
+      "embed": false
+    }
+  },
+  {
+    "id": "solid-vite",
+    "projectDir": "examples/solid-vite",
+    "buildCommand": ["pnpm", "build"],
+    "outputDir": "dist",
+    "route": "/demos/solid-vite",
+    "language": "tsx",
+    "package": "@stateloom/solid",
+    "playground": {
+      "provider": "stackblitz",
+      "url": "https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/solid-vite?file=src/main.tsx&theme=dark",
+      "embed": false
+    }
+  },
+  {
+    "id": "svelte-vite",
+    "projectDir": "examples/svelte-vite",
+    "buildCommand": ["pnpm", "build"],
+    "outputDir": "dist",
+    "route": "/demos/svelte-vite",
+    "language": "ts",
+    "package": "@stateloom/svelte",
+    "playground": {
+      "provider": "stackblitz",
+      "url": "https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/svelte-vite?file=src/main.ts&theme=dark",
+      "embed": false
+    }
+  },
+  {
+    "id": "vanilla-js",
+    "projectDir": "examples/vanilla-js",
+    "buildCommand": ["pnpm", "build"],
+    "outputDir": "dist",
+    "route": "/demos/vanilla-js",
+    "language": "javascript",
+    "package": "@stateloom/core",
+    "playground": {
+      "provider": "stackblitz",
+      "url": "https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/vanilla-js?file=src/main.ts&theme=dark",
+      "embed": false
+    }
+  },
+  {
+    "id": "angular",
+    "projectDir": "examples/angular",
+    "buildCommand": ["pnpm", "ng", "build", "--base-href", "/stateloom/demos/angular/"],
+    "outputDir": "dist/angular/browser",
+    "route": "/demos/angular",
+    "language": "ts",
+    "package": "@stateloom/angular",
+    "playground": {
+      "provider": "stackblitz",
+      "url": "https://stackblitz.com/github/sujeet-pro/stateloom/tree/main/examples/angular?file=src/app/app.component.ts&theme=dark",
+      "embed": false
+    }
+  }
+]

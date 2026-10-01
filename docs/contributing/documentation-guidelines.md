@@ -1,48 +1,42 @@
 # Documentation Guidelines
 
-These standards govern all documentation for the StateLoom project — the VitePress documentation site, README files, inline code docs, and architectural documents.
+These standards govern all documentation for the StateLoom project — the Pagesmith documentation site, README files, inline code docs, and architectural documents.
 
 ## Documentation Site Stack
 
-| Tool                 | Purpose                                                            |
-| -------------------- | ------------------------------------------------------------------ |
-| **VitePress**        | Static site generator (markdown-first, Vite-powered)               |
-| **Mermaid**          | Diagrams (loaded browser-side for zero SSR overhead)               |
-| **Shiki** (built-in) | Syntax highlighting with line highlighting, diffs, collapse, focus |
+| Tool                      | Purpose                                                                      |
+| ------------------------- | ---------------------------------------------------------------------------- |
+| **Pagesmith docs preset** | Static-first site generator with search, SEO, feeds, and GitHub Pages output |
+| **Diagramkit**            | Build-time themed SVG diagrams with incremental manifests                    |
+| **Shiki**                 | Syntax highlighting with themed code blocks                                  |
 
-### VitePress Configuration
+### Pagesmith Configuration
 
-```typescript
-// docs/.vitepress/config.ts
-import { defineConfig } from 'vitepress';
-import { withMermaid } from 'vitepress-plugin-mermaid';
-
-export default withMermaid(
-  defineConfig({
-    title: 'StateLoom',
-    description: 'Universal State Management SDK',
-    mermaid: {
-      theme: 'neutral',
-    },
-    vite: {
-      optimizeDeps: {
-        include: ['mermaid'],
-      },
-    },
-    // ...themeConfig
-  }),
-);
+```json5
+// pagesmith.config.json5
+{
+  preset: 'docs',
+  contentDir: './docs',
+  basePath: '/stateloom',
+  outDir: './docs/.vitepress/dist',
+  origin: 'https://sujeet-pro.github.io',
+}
 ```
 
-### Mermaid: Browser-Side Rendering
+### Diagrams: Build-Time Rendering
 
-Mermaid diagrams are rendered client-side via `vitepress-plugin-mermaid`. The plugin automatically converts ` ```mermaid ` code blocks into `<div class="mermaid">` elements and handles dark/light mode switching.
+Diagram sources are rendered before the docs preset using the package-local `docs/diagramkit.config.json5`. The default output is themed light/dark SVG, and the manifest skips unchanged sources.
 
-No manual theme setup is required — the plugin injects everything at build time.
+```bash
+pnpm run diagrams:build
+pnpm run docs:build
+```
+
+Keep sources beside their content, use accessible descriptions, and reference the generated themed assets from Markdown. Do not add browser-side Mermaid rendering to documentation pages.
 
 ### Code Highlighting (Shiki)
 
-VitePress's built-in Shiki provides all advanced code block features. Note: Expressive Code is not compatible with VitePress (it requires rehype; VitePress uses markdown-it).
+Pagesmith's Markdown pipeline provides syntax highlighting and supports the repository's code-block conventions. Keep examples executable in `examples/` and expose them through `examples/pagesmith.manifest.json` rather than copying generated pages into `docs/`.
 
 **Line highlighting:**
 
@@ -199,7 +193,7 @@ The documentation site has four top-level sections, accessible from the navigati
 
 ### File Naming
 
-- Use `README.md` for directory pages — VitePress `rewrites` maps them to index routes, and GitHub renders them natively
+- Use `README.md` for directory pages — the Pagesmith preset maps them to index routes, and GitHub renders them natively
 - Guide pages use descriptive slugs: `getting-started.md`, `react-vite.md`, `nextjs.md`
 - Architecture LLD pages use `<package>-design.md`: `core-design.md`, `store-design.md`
 
@@ -375,7 +369,7 @@ Use tables for comparison and decision matrices:
 
 ### Admonitions
 
-VitePress supports custom containers:
+Pagesmith supports GitHub-style alert containers:
 
 ```markdown
 ::: tip

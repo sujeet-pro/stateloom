@@ -1,0 +1,6 @@
+{
+  displayName: "Guide",
+  description: "Install StateLoom and integrate it with your application.",
+  orderBy: "manual",
+  items: ["getting-started", "demos", "vanilla-js", "react-vite", "nextjs", "vue", "solid", "svelte", "angular", "astro"],
+}

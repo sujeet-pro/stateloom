@@ -1,0 +1,6 @@
+{
+  displayName: "Contributing",
+  description: "Contribute code, tests, and documentation to StateLoom.",
+  orderBy: "manual",
+  items: ["README", "coding-guidelines", "testing-guidelines", "documentation-guidelines", "monorepo-tooling"],
+}

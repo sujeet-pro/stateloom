@@ -1,0 +1,20 @@
+{
+  displayName: "StateLoom",
+  description: "Universal State Management SDK",
+  headerLinks: [
+    { label: "Guide", path: "/guide/getting-started" },
+    { label: "Demos", path: "/guide/demos" },
+    { label: "API", path: "/api/core" },
+    { label: "Architecture", path: "/architecture/design-philosophy" },
+    { label: "Contributing", path: "/contributing" },
+  ],
+  footerLinks: [
+    {
+      header: "Project",
+      links: [
+        { label: "GitHub", path: "https://github.com/sujeet-pro/stateloom" },
+        { label: "NPM", path: "https://www.npmjs.com/org/stateloom" },
+      ],
+    },
+  ],
+}
